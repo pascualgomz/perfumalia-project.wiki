@@ -1,4 +1,4 @@
-# **1. Nombres Significativos**
+##  **1. Nombres Significativos**
 
 Utiliza nombres descriptivos y significativos para clases, métodos, variables y archivos. Esto facilita la comprensión del código por parte de otros miembros del equipo.
 
