@@ -15,4 +15,4 @@ Secciones:
 * [Logo](https://github.com/pascualgomz/perfumalia-project/wiki/Logo)
 * [Modelo Verbal](https://github.com/pascualgomz/perfumalia-project/wiki/Modelo-Verbal)
 * [Diagrama de Clases](https://github.com/pascualgomz/perfumalia-project/wiki/Diagrama-de-Clases)
-* Diagrama de Arquitectura
+* [Diagrama de Arquitectura](https://github.com/pascualgomz/perfumalia-project/wiki/Diagrama-de-Arquitectura)
