@@ -16,4 +16,4 @@ Secciones:
 * [Modelo Verbal](https://github.com/pascualgomz/perfumalia-project/wiki/Modelo-Verbal)
 * [Diagrama de Clases](https://github.com/pascualgomz/perfumalia-project/wiki/Diagrama-de-Clases)
 * [Diagrama de Arquitectura](https://github.com/pascualgomz/perfumalia-project/wiki/Diagrama-de-Arquitectura)
-* [Guía de Estilo de Programación](https://github.com/pascualgomz/perfumalia-project/wiki/Guía-de-estilo-de-programación)
+* [Guía de Estilo y Reglas de Programación](https://github.com/pascualgomz/perfumalia-project/wiki/Guía-de-estilo-de-programación)
