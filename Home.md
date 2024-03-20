@@ -17,3 +17,4 @@ Secciones:
 * [Diagrama de Clases](https://github.com/pascualgomz/perfumalia-project/wiki/Diagrama-de-Clases)
 * [Diagrama de Arquitectura](https://github.com/pascualgomz/perfumalia-project/wiki/Diagrama-de-Arquitectura)
 * [Guía de Estilo y Reglas de Programación](https://github.com/pascualgomz/perfumalia-project/wiki/Guía-de-estilo-y-reglas-de-programación)
+* [Pantallazos](https://github.com/pascualgomz/perfumalia-project/wiki/Pantallazos)
