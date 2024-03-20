@@ -1,16 +1,16 @@
-**1. Nombres Significativos**
+# **1. Nombres Significativos**
 
 Utiliza nombres descriptivos y significativos para clases, métodos, variables y archivos. Esto facilita la comprensión del código por parte de otros miembros del equipo.
 
-**2. Estructura del Proyecto**
+# **2. Estructura del Proyecto**
 
 Sigue la estructura de directorios recomendada por Django para organizar tu proyecto. Separa las aplicaciones en módulos dentro de la carpeta apps y almacena los archivos de plantilla HTML en la carpeta templates.
 
-**3. Vistas Simples**
+# **3. Vistas Simples**
 
 Mantén las vistas simples y concisas. Utiliza funciones de vista basadas en clases (CBV) cuando sea apropiado y divide las vistas en funciones/métodos más pequeños para mejorar la legibilidad.
 
-**4. Modelos Robustos**
+# **4. Modelos Robustos**
 
 Sigue el principio de **Fat models, thin views**: Mantén la lógica de negocio en los modelos y utiliza nombres de modelos descriptivos y coherentes.
 
